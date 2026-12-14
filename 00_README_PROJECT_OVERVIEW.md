@@ -1,4 +1,4 @@
-# Customer Segmentation Analysis 🚴
+# Customer Segmentation Analysis Continued 🚴
 The dataset looks sales of bikes and bike-related products, along with customer and product data.
 
 ## Business Problem: How can we increase revenue?
